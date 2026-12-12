@@ -1,21 +1,22 @@
 
 <div align="center">
-  
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7928CA,50:2AFADF,100:FF0080&height=200&section=header&text=Catherine%20Yuna&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=CSE%20(AI%20%26%20ML)%20Student%20%7C%20Aspiring%20Developer&descSize=16&descAlignY=60" width="100%"/>
-</div>
 
-</div>
+# 💜 Catherine Yuna
 
-<div align="center">
+### CSE (AI & ML) Student | Tech Enthusiast | Aspiring Developer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Catherine+Yuna!;CSE+%7C+AI+%26+ML+%7C+Robotics+%7C+IoT;Exploring+Technology+and+Building+Ideas+%F0%9F%9A%80)](https://git.io/typing-svg)
+✨ Exploring Technology • Building Ideas • Learning Every Day ✨
+
+![Profile](https://img.shields.io/badge/Student-CSE%20(AI%20%26%20ML)-7928CA?style=for-the-badge)
+![Developer](https://img.shields.io/badge/Passion-Technology-00BFA6?style=for-the-badge)
 
 </div>
 
 ---
 
 <div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Catherine+Yuna!;AI+%7C+ML+%7C+Robotics+%7C+IoT;Learning+Today%2C+Building+Tomorrow+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="90%"/>
 
@@ -23,20 +24,16 @@
 
 ---
 
-<img align="right" alt="Coding" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
-
 ## 💫 About Me
 
 - 👩‍💻 I'm **Catherine Yuna**, a Computer Science and Engineering student specializing in **Artificial Intelligence and Machine Learning**.
-- 🤖 Passionate about **Artificial Intelligence and Machine Learning**.
-- 🚀 Interested in **Robotics, IoT and Web Development**.
-- 💻 Exploring programming through C, C++, Java and Python.
-- 🌱 Currently learning new technologies and improving my technical skills.
-- 💡 Love exploring creative ideas and turning them into practical solutions.
+- 🤖 Passionate about Artificial Intelligence and Machine Learning.
+- 🔌 Interested in Robotics and Internet of Things (IoT).
+- 🌐 Exploring Web Development and modern technologies.
+- 💻 Learning C, C++, Java and Python programming.
+- 🌱 Continuously improving my technical and problem-solving skills.
+- 🚀 Love exploring new technologies and building creative ideas.
 - 🎯 Aspiring to become a skilled software developer.
-- ✨ Believe in learning, experimenting and growing every day.
-
-<br clear="right"/>
 
 ---
 
@@ -62,7 +59,7 @@
 
 | 🌐 Web Development | 💻 Programming | 🚀 Innovation |
 |:---:|:---:|:---:|
-| Building Websites | Problem Solving | Exploring Ideas |
+| Website Creation | Problem Solving | Creative Ideas |
 
 </div>
 
@@ -96,51 +93,43 @@
 
 ---
 
-## 🤖 Areas of Interest
+## 🤖 Artificial Intelligence & Machine Learning
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge" height="35"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge" height="40"/>
 
-<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge" height="35"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge" height="40"/>
 
-<img src="https://img.shields.io/badge/Robotics-1565C0?style=for-the-badge" height="35"/>
-
-<img src="https://img.shields.io/badge/Internet%20of%20Things-00897B?style=for-the-badge" height="35"/>
-
-<img src="https://img.shields.io/badge/Web%20Development-1976D2?style=for-the-badge" height="35"/>
-
-<img src="https://img.shields.io/badge/Problem%20Solving-6A1B9A?style=for-the-badge" height="35"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-1565C0?style=for-the-badge" height="40"/>
 
 </div>
 
 ---
 
-## 📊 GitHub Profile Views
+## 🔌 Robotics & IoT
 
 <div align="center">
 
-<img src="https://count.getloli.com/@:catherineyuna1401-cloud?theme=booru-twifanartsfw&padding=7&scale=1&align=top&pixelated=1&darkmode=auto"/>
+<img src="https://img.shields.io/badge/Robotics-1565C0?style=for-the-badge" height="40"/>
+
+<img src="https://img.shields.io/badge/Internet%20of%20Things-00897B?style=for-the-badge" height="40"/>
+
+<img src="https://img.shields.io/badge/Automation-FF6F00?style=for-the-badge" height="40"/>
 
 </div>
 
 ---
 
-## 📈 GitHub Stats
+## 🛠️ Developer Tools
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catherineyuna1401-cloud&theme=tokyonight" width="95%"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="40"/>
 
-</div>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
 
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=catherineyuna1401-cloud&theme=tokyonight&hide_border=true" width="90%"/>
+<img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" height="40"/>
 
 </div>
 
@@ -157,6 +146,36 @@
 📌 Robotics and IoT
 📌 Problem Solving
 ```
+
+---
+
+## 👀 Profile Views
+
+<div align="center">
+
+<img src="https://count.getloli.com/@:catherineyuna1401-cloud?theme=booru-twifanartsfw&padding=7&scale=1&align=top&pixelated=1&darkmode=auto"/>
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catherineyuna1401-cloud&theme=tokyonight" width="95%"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=catherineyuna1401-cloud&theme=tokyonight&hide_border=true" width="90%"/>
+
+</div>
 
 ---
 
@@ -184,10 +203,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:ffcc00,25:00ff88,50:2afadf,75:7928ca,100:ff0080" width="100%"/>
+# 💜 Thank You for Visiting My Profile!
 
-### 💜 Thank You for Visiting My Profile!
+### Keep Learning | Keep Exploring | Keep Building 🚀
 
-**Keep Learning | Keep Exploring | Keep Building 🚀**
+✨ See You Again! ✨
+
+<br/>
+
+<img src="https://img.shields.io/badge/-%20-7928CA?style=for-the-badge" height="12"/><img src="https://img.shields.io/badge/-%20-2AFADF?style=for-the-badge" height="12"/><img src="https://img.shields.io/badge/-%20-FF0080?style=for-the-badge" height="12"/><img src="https://img.shields.io/badge/-%20-00FF88?style=for-the-badge" height="12"/><img src="https://img.shields.io/badge/-%20-FFCC00?style=for-the-badge" height="12"/>
+
+**Made with 💜 by Catherine Yuna**
 
 </div>
