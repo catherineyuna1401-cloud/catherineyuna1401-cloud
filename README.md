@@ -1,7 +1,9 @@
 
 <div align="center">
   
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Catherine%20Yuna&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=CSE%20(AI%20%26%20ML)%20Student%20%7C%20Tech%20Enthusiast%20%7C%20Aspiring%20Developer&descAlignY=55&descSize=16&color=0:ff0080,25:7928ca,50:2afadf,75:00ff88,100:ffcc00" width="100%"/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7928CA,50:2AFADF,100:FF0080&height=200&section=header&text=Catherine%20Yuna&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=CSE%20(AI%20%26%20ML)%20Student%20%7C%20Aspiring%20Developer&descSize=16&descAlignY=60" width="100%"/>
+</div>
 
 </div>
 
